@@ -1,0 +1,24 @@
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(20, 25px); 
+    grid-template-rows: repeat(20, 25px);    
+    gap: 2px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.casilla {
+    width: 25px;
+    height: 25px;
+    background-color: #ddd;
+    border: 1px solid #bbb;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+}
+
+.casilla:hover {
+    background-color: #ccc;
+}
